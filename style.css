@@ -1,0 +1,11 @@
+:root { color-scheme: dark; }
+body { margin: 0; font: 17px/1.6 ui-rounded, -apple-system, "SF Pro Rounded", system-ui, sans-serif;
+       background: radial-gradient(circle at 20% 0%, #3b2a6e 0, #15122b 45%, #0d0c1a 100%) fixed; color: #e9e6f5; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { font-size: 44px; font-weight: 900; margin: 0 0 4px;
+     background: linear-gradient(135deg, #ff6166, #f545a0, #8b5cf6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+h2 { font-size: 21px; margin: 32px 0 8px; color: #fff; }
+p, li { color: #cfcae3; }
+.muted { color: #8f89aa; font-size: 15px; }
+a { color: #2ecbbf; }
+nav { margin-top: 40px; font-size: 15px; }
